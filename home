@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bali Hidden Gem | Jelajahi Sisi Lain Bali</title>
+    <style>
+        /* CSS Sederhana agar tampilan menarik */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: #333; }
+        header { background: #2c3e50; color: white; padding: 2rem; text-align: center; }
+        nav { background: #f4f4f4; padding: 10px; text-align: center; border-bottom: 2px solid #ddd; }
+        nav a { margin: 0 15px; text-decoration: none; color: #2c3e50; font-weight: bold; }
+        
+        .container { max-width: 1000px; margin: 20px auto; padding: 0 20px; }
+        .gem-card { display: flex; flex-wrap: wrap; margin-bottom: 30px; border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff; }
+        .gem-card img { width: 100%; max-width: 400px; height: auto; object-fit: cover; }
+        .gem-info { padding: 20px; flex: 1; }
+        
+        footer { text-align: center; padding: 20px; background: #2c3e50; color: white; margin-top: 40px; }
+        .badge { background: #e67e22; color: white; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Surga Tersembunyi di Bali</h1>
+    <p>Menemukan keajaiban di luar jalur turis utama.</p>
+</header>
+
+<nav>
+    <a href="#pantai">Pantai</a>
+    <a href="#airterjun">Air Terjun</a>
+    <a href="#budaya">Budaya & Desa</a>
+</nav>
+
+<div class="container">
+
+    <section id="pantai">
+        <h2>Kategori: Pantai</h2>
+        <div class="gem-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=400&q=80" alt="Pantai Nyang Nyang">
+            <div class="gem-info">
+                <span class="badge">Uluwatu</span>
+                <h3>Pantai Nyang Nyang</h3>
+                <p>Pantai pasir putih yang luas ini tersembunyi di bawah tebing tinggi. Untuk mencapainya, kamu perlu sedikit usaha menuruni ratusan anak tangga, tapi pemandangan pesawat tua di tepi pantai dan ketenangannya sangat sepadan!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="airterjun">
+        <h2>Kategori: Air Terjun</h2>
+        <div class="gem-card">
+            <img src="https://images.unsplash.com/photo-1552011600-478637434241?auto=format&fit=crop&w=400&q=80" alt="Banyu Wana Amertha">
+            <div class="gem-info">
+                <span class="badge">Buleleng</span>
+                <h3>Banyu Wana Amertha</h3>
+                <p>Salah satu air terjun tercantik di Bali Utara yang masih jarang dikunjungi. Memiliki beberapa aliran air yang melebar seperti tirai di tengah hutan yang sangat asri.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Tugas Website Wisata - [Nama Kamu]</p>
+</footer>
+
+</body>
+</html>
